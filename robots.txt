@@ -1,0 +1,5 @@
+# Versão de demonstração: não indexar. Ao publicar de verdade, troque por "Allow: /" e remova o noindex do HTML.
+User-agent: *
+Disallow: /
+
+Sitemap: https://siteslab1.github.io/viva-voce-pilates/sitemap.xml

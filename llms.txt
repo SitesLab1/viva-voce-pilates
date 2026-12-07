@@ -1,0 +1,13 @@
+# Viva Você Pilates e Fisioterapia
+
+> Estúdio de Pilates em turmas de até 7 pessoas e fisioterapia no Jardim das Margaridas, Salvador-BA.
+
+## Páginas
+- [Início](https://siteslab1.github.io/viva-voce-pilates/): apresentação, aulas, estrutura, planos, depoimentos, perguntas frequentes e como chegar.
+- [Política de Privacidade](https://siteslab1.github.io/viva-voce-pilates/privacidade.html): o site não coleta dados pessoais.
+
+## Informações
+- Endereço: R. Acácia Amarela, 101, Jardim das Margaridas, Salvador-BA, 41502-310.
+- WhatsApp: (71) 99950-2787.
+- Instagram: https://www.instagram.com/jaidecleto
+- Horário: segunda 06:30 às 20:00; terça 05:30 às 21:00; quarta 06:30 às 20:00; quinta 05:30 às 21:00; sexta 06:30 às 13:00; sábado e domingo fechado.
